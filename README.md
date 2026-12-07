@@ -53,11 +53,11 @@ My work spans interactive web applications, browser-native analytics, machine le
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/neevlila/TexSetu">TEXSETU</a></h3>
-      <strong>B2B textile workflow platform</strong><br /><br />
-      A collaborative application for textile job-work coordination, provider discovery, quotations and production workflow tracking.<br /><br />
-      <code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code><br /><br />
-      <a href="https://texsetu.onrender.com/">Live application</a> · <a href="https://github.com/neevlila/TexSetu">Source code</a>
+      <h3><a href="https://github.com/neevlila/jarvis">J.A.R.V.I.S.</a></h3>
+      <strong>Multi-provider AI desktop ecosystem</strong><br /><br />
+      A modular assistant for AI-powered code workflows, desktop automation and structured engineering tasks.<br /><br />
+      <code>Python</code> <code>Flask</code> <code>Gemini</code> <code>NVIDIA NIM</code><br /><br />
+      <a href="https://github.com/neevlila/jarvis">Source code</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/neevlila/krishi-mitra">KRISHI MITRA</a></h3>
@@ -113,7 +113,7 @@ For verified coursework and certifications, see my [LinkedIn profile](https://ww
 ## 05 / GitHub Highlights
 
 <div align="center">
-  <a href="https://github.com/neevlila?tab=repositories"><img src="assets/github-projects.svg" alt="Featured GitHub projects: VECTALIS, Face Mark, TexSetu, and Krishi Mitra" width="49%" /></a>
+  <a href="https://github.com/neevlila?tab=repositories"><img src="assets/github-projects.svg" alt="Featured GitHub projects: VECTALIS, Face Mark, J.A.R.V.I.S., and Krishi Mitra" width="49%" /></a>
   <a href="https://github.com/neevlila?tab=repositories"><img src="assets/github-stack.svg" alt="Development technologies used in my GitHub projects" width="49%" /></a>
 </div>
 
