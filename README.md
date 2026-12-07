@@ -1,87 +1,144 @@
-<!-- SEO: Neev Lila | AI Product Builder | Prompt Engineer | AI Workflow Engineer | Ahmedabad -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F62FE&height=140&section=header&text=Neev%20Lila&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Product%20Builder%20%7C%20Prompt%20Engineer&descAlignY=60&descColor=A8C8FF&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1B,45:111B35,100:173B70&height=205&section=header&text=NEEV%20LILA&fontColor=F5F8FF&fontSize=57&fontAlignY=38&desc=AI%20PRODUCT%20BUILDER%20%E2%80%A2%20FULL-STACK%20DEVELOPER&descSize=17&descColor=9FD8FF&descAlignY=63" alt="Neev Lila — AI Product Builder and Full-Stack Developer" width="100%" />
 
-**B.Tech IT · Ahmedabad, India · Open to AI Builder & Freelance roles**
+<br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-neevlila.vercel.app-0F62FE?style=flat-square&logo=vercel&logoColor=white)](https://neevlila.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-neevlila-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neevlila)
-[![Email](https://img.shields.io/badge/Email-nneev223@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nneev223@gmail.com)
+**I turn ideas into working software.**
+
+AI-powered products · Data platforms · Computer vision · Full-stack development
+
+<br />
+
+<a href="https://neevlila.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"></a>&nbsp;
+<a href="https://www.linkedin.com/in/neevlila/"><img alt="LinkedIn" src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-15294B?style=for-the-badge&logo=linkedin&logoColor=white"></a>&nbsp;
+<a href="mailto:nneev223@gmail.com"><img alt="Email" src="https://img.shields.io/badge/GET_IN_TOUCH-15294B?style=for-the-badge&logo=gmail&logoColor=white"></a>
+
+<br />
+
+<sub>Based in Ahmedabad, India &nbsp;·&nbsp; B.Tech Information Technology &nbsp;·&nbsp; Open to relevant internships and collaborations</sub>
 
 </div>
 
----
+<br />
 
-Most people use AI to write emails faster. I use it to build products.
+## 01 / About
 
-I'm **Neev Lila** — I design and ship AI-powered tools using ChatGPT, Claude, and Gemini as the medium, not just helpers. My process is system design first, prompt architecture second, then build and iterate until it actually works. Not vibe coding. Structured engineering with AI as the tool.
+I'm **Neev Lila**, an IT student and AI product builder focused on taking practical software from concept to deployment.
 
-I've built a 1900-line voice-activated desktop assistant, a deployed legal chatbot, an ML spam detector, and a full-stack AI sustainability analyzer — across Python, React, TypeScript, and multiple AI APIs.
+My work spans interactive web applications, browser-native analytics, machine learning and desktop automation. I use AI-assisted development as part of an engineering workflow, with an emphasis on architecture, integration, debugging and verification. **The product needs to work beyond the demo.**
 
----
+> **What I care about:** clear interfaces, useful automation, reliable systems and technology that solves a specific problem.
 
-## 🚀 Projects
+<br />
 
-| Project | What It Does | Stack |
-|---------|-------------|-------|
-| [🤖 **Jarvis**](#) | Voice-activated AI desktop assistant — Gemini 2.5 Pro, 25+ commands, motion detection, system automation | Python · Gemini API · OpenCV · Win32 · pyttsx3 |
-| [🌱 **Sustainable Token Analyzer**](https://sustainable-token-analyzer.netlify.app) | Analyzes AI prompts for token cost, energy & carbon footprint — NVIDIA Qwen 2.5 72B rewrites them | React · TypeScript · Netlify Functions · NVIDIA API · Recharts |
-| [⚖️ **Law-Bot**](https://lawbot-teal.vercel.app) | AI legal assistant that translates complex legal language into plain English — built for SIH hackathon | React · TypeScript · Gemini API · Vercel |
-| [🛡️ **SMS Spam Detector**](https://ai-based-sms-spam-detection.onrender.com) | Real-time spam & phishing detection · 98% accuracy — deployed Streamlit app, not just a notebook | Python · Scikit-learn · TF-IDF · Streamlit |
+## 02 / Selected Work
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/neevlila/Vectalis">VECTALIS</a></h3>
+      <strong>AI-powered business intelligence</strong><br /><br />
+      Browser-native data analysis and interactive dashboards powered by DuckDB-WASM, Apache ECharts, serverless AI integration and Supabase.<br /><br />
+      <code>React</code> <code>TypeScript</code> <code>DuckDB-WASM</code> <code>Vercel</code><br /><br />
+      <a href="https://vectalis.vercel.app/">Live application</a> · <a href="https://github.com/neevlila/Vectalis">Source code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/neevlila/Face-Recognition-Attendence-System">FACE MARK</a></h3>
+      <strong>Local-first computer vision</strong><br /><br />
+      A desktop attendance system with real-time face recognition, enrollment, duplicate protection and an administrative analytics dashboard.<br /><br />
+      <code>Python</code> <code>OpenCV</code> <code>Flask</code> <code>SQLite</code><br /><br />
+      <a href="https://face-mark-alpha.vercel.app/">Project website</a> · <a href="https://github.com/neevlila/Face-Recognition-Attendence-System">Source code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/neevlila/TexSetu">TEXSETU</a></h3>
+      <strong>B2B textile workflow platform</strong><br /><br />
+      A collaborative application for textile job-work coordination, provider discovery, quotations and production workflow tracking.<br /><br />
+      <code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code><br /><br />
+      <a href="https://texsetu.onrender.com/">Live application</a> · <a href="https://github.com/neevlila/TexSetu">Source code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/neevlila/krishi-mitra">KRISHI MITRA</a></h3>
+      <strong>AI-assisted agricultural guidance</strong><br /><br />
+      A multilingual agricultural platform combining crop advisory, image-based disease assistance and localized weather information.<br /><br />
+      <code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>AI APIs</code><br /><br />
+      <a href="https://krishi-miitra.vercel.app/">Live application</a> · <a href="https://github.com/neevlila/krishi-mitra">Source code</a>
+    </td>
+  </tr>
+</table>
 
-## 🛠️ Skills
+<br />
 
-**AI & Prompting**
-`Prompt Engineering` `Prompt Architecture` `AI Product Building` `AI Workflow Design` `LLM Integration` `Generative AI` `Agentic AI` `AI-Assisted Development` `AI-Augmented Development` `Rapid Prototyping` `No-Code Development` `Real-Time Data Processing` `Edge Case Testing` `Systems Design`
+## 03 / Technical Focus
 
-**Tools & Platforms**
-`ChatGPT` `Claude` `Google Gemini API` `NVIDIA API` `n8n` `Streamlit` `Supabase` `Vercel` `Netlify`
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Interface & Product</strong><br /><br />
+      React · TypeScript · JavaScript<br />
+      Tailwind CSS · Vite<br />
+      Responsive UI · Design systems
+    </td>
+    <td width="33%" valign="top">
+      <strong>Backend & Cloud</strong><br /><br />
+      Python · FastAPI · Flask<br />
+      Supabase · PostgreSQL<br />
+      REST APIs · Vercel · Git
+    </td>
+    <td width="33%" valign="top">
+      <strong>AI & Data</strong><br /><br />
+      LLM APIs · Prompt architecture<br />
+      OpenCV · scikit-learn<br />
+      DuckDB · Analytics · Testing
+    </td>
+  </tr>
+</table>
 
-**Development**
-`Python` `React.js` `TypeScript` `Tailwind CSS` `API Integration` `Git` `GitHub`
+**How I work**
 
----
+`Define the problem` → `Design the system` → `Build & integrate` → `Test edge cases` → `Deploy & iterate`
 
-## 🏅 Certifications
+<br />
 
-| Certificate | Issuer | Date |
-|------------|--------|------|
-| [AI Fluency for Students](https://verify.skilljar.com/c/wh7hqydn5j82) | Anthropic | Apr 2026 |
-| [Prompt Engineering](https://www.cloudskillsboost.google/public_profiles/11b5e5d0-f446-4102-b7e0-6e9570fb292f/badges/18623811) | Google Cloud | Sep 2025 |
-| [n8n No Code AI Agent Builder](https://certificates.simplicdn.net/share/9137360_94957271760069546686.png) | Simplilearn | Oct 2025 |
-| [Agentic AI on AWS](https://drive.google.com/file/d/1X_VwKl7FCArOz1Iz9nx6m8EsjX040iXM/view) | Amazon Web Services | Nov 2025 |
-| [Gemini Certified Student](https://edu.exceedlms.com/student/award/MDUbWqtzaNBgM27eAawpk2q2) | Google | Dec 2025 |
-| [GenAI Powered Data Analytics](https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_68d57892e8c126991b15d05a_1758830408377_completion_certificate.pdf) | Tata / Forage | Sep 2025 |
-| [Cyber Security Job Simulation](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_68d6c37f7ede33c1018bd655_1760721809188_completion_certificate.pdf) | Deloitte / Forage | Oct 2025 |
-| [OpenUSD: Using Attributes](https://learn.nvidia.com/certificates?id=WUulj3U2SiOMgveVHSbk5w) | NVIDIA | — |
+## 04 / Beyond the Highlights
 
----
+I also explore desktop AI assistants, machine-learning applications and developer tooling. You can browse the rest of my experiments and repositories on [GitHub](https://github.com/neevlila?tab=repositories).
 
-## 📊 GitHub Stats
+For verified coursework and certifications, see my [LinkedIn profile](https://www.linkedin.com/in/neevlila/) or [portfolio](https://neevlila.vercel.app/).
+
+<br />
+
+## 05 / GitHub Activity
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=neevlila&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=0F62FE&icon_color=0F62FE&text_color=C9D1D9&cache_seconds=1800" height="160"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neevlila&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0F62FE&text_color=C9D1D9&cache_seconds=1800" height="160"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=neevlila&show_icons=true&hide_border=true&bg_color=0D1528&title_color=8DBBFF&text_color=D7E2F4&icon_color=60A5FA">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=neevlila&show_icons=true&hide_border=true&bg_color=F3F7FD&title_color=174EA6&text_color=23314A&icon_color=2563EB">
+    <img alt="GitHub contribution statistics" src="https://github-readme-stats.vercel.app/api?username=neevlila&show_icons=true&hide_border=true" height="165" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=neevlila&layout=compact&hide_border=true&bg_color=0D1528&title_color=8DBBFF&text_color=D7E2F4">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=neevlila&layout=compact&hide_border=true&bg_color=F3F7FD&title_color=174EA6&text_color=23314A">
+    <img alt="Most represented languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neevlila&layout=compact&hide_border=true" height="165" />
+  </picture>
 </div>
 
+<sub>Statistics are generated by a third-party service and may be temporarily unavailable or incomplete. Languages reflect repository composition, not proficiency.</sub>
+
+<br />
+
+## 06 / Let's Connect
+
+Interested in building something practical together, discussing an internship or reviewing one of my projects?
+
+**[Portfolio](https://neevlila.vercel.app/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/neevlila/)** &nbsp;·&nbsp; **[Email](mailto:nneev223@gmail.com)**
+
+<br />
+
 <div align="center">
-
-<img src="https://streak-stats.demolab.com?user=neevlila&theme=tokyonight&hide_border=true&background=0D1117&ring=0F62FE&fire=0F62FE&currStreakLabel=0F62FE" height="160"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F62FE&height=80&section=footer" width="100%"/>
-
-<sub>Neev Lila — AI Product Builder · Ahmedabad, India · nneev223@gmail.com</sub>
-
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1B,100:173B70&height=7&section=footer" width="100%" alt="" />
+  <sub>Designed with intention. Built to ship.</sub>
 </div>
